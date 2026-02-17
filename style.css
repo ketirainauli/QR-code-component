@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Outfut' sans-serif;
+    font-size: 15px;
+    background-color: hsl(212,45%,89%);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap: 2rem;        
+}
+
+.card {
+    background-color: hsl(0,0%,100%);
+    border-radius: 15px;
+    padding: 1.5rem;
+    max-width: 320px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+h2 {
+    font-size: 15px;
+    font-weight: 700;
+    color:hsl(218,44%,22%);
+    margin-bottom: 1rem;
+}
+
+p{
+    font-size: 15px;
+    font-weight: 400;
+    color: hsl(216,15%,48%);
+    line-height: 1.5;
+}
+
+img{
+    background-color: hsl(0,0%.100%);
+    max-width: 100%;
+    /* padding: 15px; */
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    height:auto;
+}
+@media screen and (max-width:375px)   {
+body{
+    padding: 15px;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+
+    
+}
